@@ -22,3 +22,5 @@ It seems something is wrong either with the model or with OpenModelica event han
 You can use Dymola as well, just insert a realtime synchronization.
 
 Does anybody have an idea how the score could be counted? (and displayed?)
+
+There is no computer player. You need to play against yourself or your colleagues.
