@@ -15,7 +15,7 @@ With the newest OpenModelica, you can simulate this model interactively. Use the
 
 Remarks:
 
-These use case is pretty experimental and relies on the latest developments. Fell free to ask if things are unclear.
+This use case is pretty experimental and relies on the latest developments. Fell free to ask if things are unclear.
 
 It seems something is wrong either with the model or with OpenModelica event handling. Sometimes, I dont miss the ball when I should.
 
